@@ -12,9 +12,21 @@ C# on oliokieli (Object Oriented Programming, OOP). Siinä kaikki ohjelmointi te
 
 Terminologisesti luokassa ominaisuuksia kutsutaan kentiksi (field) ja vasta luokasta johdetussa (instantiated) oliossa niitä kutsutaan ominaisuuksiksi. Luokkaan voidaan määritellä funktioita, joita olio-ohjelmoinnissa kutsutaan metodeiksi (method). Metodien avulla olio tekee jotain: suorittaa laskutoimituksen, tallentaa tietoja tiedostoon tms.
 
-Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type defination) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo.
+Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo (set value).
+
+## Yksinkertaiset tietotyypit
 
 | Englanti | Suomi | Käyttötarkoitus
 |---|---|---|
-int | kokonaisluku | Numerot ilman desimaaliosaa esim. 5
-char | kirjain | Yksittäinen merkki, esim. "k" 
+long | kokonaisluku 64 bittiä, mukana etumerkki | Saadaan ERITTÄIN SUURIA lukuja!
+int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa esim. 5
+char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
+string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Kalle" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. 'Kalle "Kyylä" Heikkilä' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Kalle's favorite language is Python"
+bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
+decimal | desimaaliluku | suuri numeerinen tarkkuus max 29 numeroa
+float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
+double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
+
+> :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
+
+Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
